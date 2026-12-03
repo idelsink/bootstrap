@@ -1,0 +1,521 @@
+[2026-12-03T02:05:31.467Z] [command]/usr/bin/docker run --rm --volume /home/runner/work/renovate-runner/renovate-runner/config.js:/usr/src/app/config.js:ro --volume /home/runner/work/_temp/renovate-cache/renovate/repository:/tmp/renovate/cache/renovate/repository --env RENOVATE_RUNNER_REPO --env RENOVATE_TOKEN --env RENOVATE_REPOSITORIES --env LOG_LEVEL --env CI ghcr.io/renovatebot/renovate:45.4.0@sha256:fee4fdbe137e25cfaa5f4a53f6be4869afae9fd6e32dc94c8855554d8f020f89
+[2026-12-03T02:05:31.545Z] Unable to find image 'ghcr.io/renovatebot/renovate:45.4.0@sha256:fee4fdbe137e25cfaa5f4a53f6be4869afae9fd6e32dc94c8855554d8f020f89' locally
+[2026-12-03T02:05:31.923Z] ghcr.io/renovatebot/renovate@sha256:fee4fdbe137e25cfaa5f4a53f6be4869afae9fd6e32dc94c8855554d8f020f89: Pulling from renovatebot/renovate
+[2026-12-03T02:05:32.100Z] 9be76161cb7a: Pulling fs layer
+[2026-12-03T02:05:32.101Z] 3e247eb7b535: Pulling fs layer
+[2026-12-03T02:05:32.101Z] be97aff21e1c: Pulling fs layer
+[2026-12-03T02:05:32.101Z] ba1f69d08977: Pulling fs layer
+[2026-12-03T02:05:32.101Z] 4f4fb700ef54: Pulling fs layer
+[2026-12-03T02:05:32.101Z] 0e9b722b235c: Pulling fs layer
+[2026-12-03T02:05:32.101Z] 0ed34897267f: Pulling fs layer
+[2026-12-03T02:05:32.101Z] e90ad852edb9: Pulling fs layer
+[2026-12-03T02:05:32.101Z] 890794e2ea63: Pulling fs layer
+[2026-12-03T02:05:32.101Z] 8d49568568f3: Pulling fs layer
+[2026-12-03T02:05:32.101Z] 627851fddc7b: Pulling fs layer
+[2026-12-03T02:05:32.149Z] 4f4fb700ef54: Already exists
+[2026-12-03T02:05:32.248Z] be97aff21e1c: Download complete
+[2026-12-03T02:05:32.249Z] 3e247eb7b535: Download complete
+[2026-12-03T02:05:32.349Z] 8d49568568f3: Download complete
+[2026-12-03T02:05:32.351Z] ba1f69d08977: Download complete
+[2026-12-03T02:05:32.447Z] 8d0188aa9a48: Download complete
+[2026-12-03T02:05:32.448Z] 9be76161cb7a: Download complete
+[2026-12-03T02:05:32.549Z] 627851fddc7b: Download complete
+[2026-12-03T02:05:32.849Z] 890794e2ea63: Download complete
+[2026-12-03T02:05:33.348Z] 0ed34897267f: Download complete
+[2026-12-03T02:05:34.153Z] 9be76161cb7a: Pull complete
+[2026-12-03T02:05:34.347Z] e90ad852edb9: Download complete
+[2026-12-03T02:05:34.448Z] 0e9b722b235c: Download complete
+[2026-12-03T02:05:34.856Z] 0ed34897267f: Pull complete
+[2026-12-03T02:05:35.354Z] 890794e2ea63: Pull complete
+[2026-12-03T02:05:35.454Z] 627851fddc7b: Pull complete
+[2026-12-03T02:05:38.053Z] 8d49568568f3: Pull complete
+[2026-12-03T02:05:38.053Z] ba1f69d08977: Pull complete
+[2026-12-03T02:05:38.055Z] 0e9b722b235c: Pull complete
+[2026-12-03T02:05:44.449Z] be97aff21e1c: Pull complete
+[2026-12-03T02:05:44.451Z] e90ad852edb9: Pull complete
+[2026-12-03T02:05:44.470Z] 4f4fb700ef54: Pull complete
+[2026-12-03T02:05:44.471Z] 3e247eb7b535: Pull complete
+[2026-12-03T02:05:44.471Z] Digest: sha256:fee4fdbe137e25cfaa5f4a53f6be4869afae9fd6e32dc94c8855554d8f020f89
+[2026-12-03T02:05:44.471Z] Status: Downloaded newer image for ghcr.io/renovatebot/renovate@sha256:fee4fdbe137e25cfaa5f4a53f6be4869afae9fd6e32dc94c8855554d8f020f89
+[2026-12-03T02:05:53.891Z]  INFO: Renovate started
+[2026-12-03T02:05:53.891Z]        "renovateVersion": "45.4.0"
+[2026-12-03T02:05:53.891Z] DEBUG: Using RE2 regex engine
+[2026-12-03T02:05:53.892Z] DEBUG: Parsing configs
+[2026-12-03T02:05:53.894Z] DEBUG: Checking for config file in config.js
+[2026-12-03T02:05:53.899Z]  WARN: Config needs migrating
+[2026-12-03T02:05:53.899Z]        "configType": "config.js",
+[2026-12-03T02:05:53.899Z]        "originalConfig": {
+[2026-12-03T02:05:53.899Z]          "platform": "github",
+[2026-12-03T02:05:53.899Z]          "repositoryCache": "enabled",
+[2026-12-03T02:05:53.899Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-03T02:05:53.899Z]          "dependencyDashboardFooter": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)",
+[2026-12-03T02:05:53.899Z]          "onboardingConfig": {
+[2026-12-03T02:05:53.899Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-03T02:05:53.899Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-03T02:05:53.899Z]          }
+[2026-12-03T02:05:53.899Z]        },
+[2026-12-03T02:05:53.899Z]        "migratedConfig": {
+[2026-12-03T02:05:53.899Z]          "platform": "github",
+[2026-12-03T02:05:53.899Z]          "repositoryCache": "enabled",
+[2026-12-03T02:05:53.899Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-03T02:05:53.899Z]          "dependencyDashboard": {
+[2026-12-03T02:05:53.899Z]            "footer": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)"
+[2026-12-03T02:05:53.899Z]          },
+[2026-12-03T02:05:53.899Z]          "onboardingConfig": {
+[2026-12-03T02:05:53.899Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-03T02:05:53.899Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-03T02:05:53.899Z]          }
+[2026-12-03T02:05:53.899Z]        }
+[2026-12-03T02:05:53.906Z] DEBUG: No additional config file found specified - skipping
+[2026-12-03T02:05:53.918Z] DEBUG: File config
+[2026-12-03T02:05:53.918Z]        "config": {
+[2026-12-03T02:05:53.918Z]          "platform": "github",
+[2026-12-03T02:05:53.919Z]          "repositoryCache": "enabled",
+[2026-12-03T02:05:53.919Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-03T02:05:53.919Z]          "dependencyDashboard": {
+[2026-12-03T02:05:53.919Z]            "footer": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)"
+[2026-12-03T02:05:53.919Z]          },
+[2026-12-03T02:05:53.919Z]          "onboardingConfig": {
+[2026-12-03T02:05:53.919Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-03T02:05:53.919Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-03T02:05:53.919Z]          }
+[2026-12-03T02:05:53.919Z]        }
+[2026-12-03T02:05:53.919Z] DEBUG: Additional file config
+[2026-12-03T02:05:53.919Z]        "config": {}
+[2026-12-03T02:05:53.919Z] DEBUG: CLI config
+[2026-12-03T02:05:53.919Z]        "config": {}
+[2026-12-03T02:05:53.919Z] DEBUG: Env config
+[2026-12-03T02:05:53.919Z]        "config": {
+[2026-12-03T02:05:53.919Z]          "hostRules": [],
+[2026-12-03T02:05:53.919Z]          "token": "***********",
+[2026-12-03T02:05:53.919Z]          "repositories": ["idelsink/bootstrap"]
+[2026-12-03T02:05:53.919Z]        }
+[2026-12-03T02:05:53.919Z] DEBUG: Resolved global extends
+[2026-12-03T02:05:53.919Z]        "config": undefined
+[2026-12-03T02:05:53.920Z] DEBUG: Combined config
+[2026-12-03T02:05:53.920Z]        "config": {
+[2026-12-03T02:05:53.920Z]          "platform": "github",
+[2026-12-03T02:05:53.920Z]          "repositoryCache": "enabled",
+[2026-12-03T02:05:53.920Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-03T02:05:53.920Z]          "dependencyDashboard": {
+[2026-12-03T02:05:53.920Z]            "footer": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)"
+[2026-12-03T02:05:53.920Z]          },
+[2026-12-03T02:05:53.920Z]          "onboardingConfig": {
+[2026-12-03T02:05:53.920Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-03T02:05:53.920Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-03T02:05:53.920Z]          },
+[2026-12-03T02:05:53.920Z]          "hostRules": [],
+[2026-12-03T02:05:53.920Z]          "token": "***********",
+[2026-12-03T02:05:53.920Z]          "repositories": ["idelsink/bootstrap"]
+[2026-12-03T02:05:53.920Z]        }
+[2026-12-03T02:05:53.920Z] DEBUG: Enabling forkProcessing while in non-autodiscover mode
+[2026-12-03T02:05:53.920Z] DEBUG: Enabling onboardingNoDeps while in non-autodiscover mode
+[2026-12-03T02:05:53.941Z] DEBUG: Found valid git version: 2.56.1
+[2026-12-03T02:05:53.942Z] DEBUG: Containerbase image version is compatible
+[2026-12-03T02:05:53.942Z]        "version": "15.0.1"
+[2026-12-03T02:05:53.942Z] DEBUG: Setting global hostRules
+[2026-12-03T02:05:53.947Z] DEBUG: Using default github endpoint: https://api.github.com/
+[2026-12-03T02:05:53.953Z] DEBUG: hostRules: authentication already set for api.github.com
+[2026-12-03T02:05:53.954Z] DEBUG: Using queue: host=api.github.com, concurrency=16
+[2026-12-03T02:05:54.233Z] DEBUG: Platform config
+[2026-12-03T02:05:54.233Z]        "platformConfig": {
+[2026-12-03T02:05:54.233Z]          "host": {"type": "github", "apiUrl": {}},
+[2026-12-03T02:05:54.233Z]          "isGHApp": true,
+[2026-12-03T02:05:54.233Z]          "userDetails": {
+[2026-12-03T02:05:54.233Z]            "username": "renovate-iws[bot]",
+[2026-12-03T02:05:54.233Z]            "name": "renovate-iws[bot]",
+[2026-12-03T02:05:54.233Z]            "id": 260228940,
+[2026-12-03T02:05:54.233Z]            "email": null
+[2026-12-03T02:05:54.233Z]          }
+[2026-12-03T02:05:54.233Z]        },
+[2026-12-03T02:05:54.233Z]        "renovateUsername": "renovate-iws[bot]"
+[2026-12-03T02:05:54.236Z] DEBUG: Using platform gitAuthor: renovate-iws[bot] <260228940+renovate-iws[bot]@users.noreply.github.com>
+[2026-12-03T02:05:54.236Z] DEBUG: Adding token authentication for api.github.com (hostType=github) to hostRules
+[2026-12-03T02:05:54.237Z] DEBUG: Using baseDir: /tmp/renovate
+[2026-12-03T02:05:54.238Z] DEBUG: Using cacheDir: /tmp/renovate/cache
+[2026-12-03T02:05:54.238Z] DEBUG: Using containerbaseDir: /tmp/renovate/cache/containerbase
+[2026-12-03T02:05:54.239Z] DEBUG: Initializing Renovate internal cache into /tmp/renovate/cache/renovate/renovate-cache-v1
+[2026-12-03T02:05:54.239Z] DEBUG: Commits limit = null
+[2026-12-03T02:05:54.239Z] DEBUG: Setting global hostRules
+[2026-12-03T02:05:54.242Z] DEBUG: Adding token authentication for api.github.com (hostType=github) to hostRules
+[2026-12-03T02:05:54.242Z] DEBUG: validatePresets()
+[2026-12-03T02:05:54.252Z] DEBUG: Reinitializing hostRules for repo
+[2026-12-03T02:05:54.253Z] DEBUG: Clearing hostRules
+[2026-12-03T02:05:54.253Z] DEBUG: Adding token authentication for api.github.com (hostType=github) to hostRules
+[2026-12-03T02:05:54.255Z]  INFO: Repository started (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.255Z]        "renovateVersion": "45.4.0"
+[2026-12-03T02:05:54.257Z] DEBUG: Using localDir: /tmp/renovate/repos/github/idelsink/bootstrap (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.257Z] DEBUG: PackageFiles.clear() - Package files deleted (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.258Z] DEBUG: initRepo("idelsink/bootstrap") (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.260Z] DEBUG: hostRules: authentication already set for api.github.com (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.260Z] DEBUG: Using queue: host=api.github.com, concurrency=16 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.663Z] DEBUG: idelsink/bootstrap default branch = main (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.664Z] DEBUG: Issues cache: Adding 1 issues to reconcile queue (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.664Z] DEBUG: Using app token for git init (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.665Z] DEBUG: fetchBranchCommits(): url=https://**redacted**@github.com/idelsink/bootstrap.git (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.969Z] DEBUG: Repository cache is restored from revision 13 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.969Z] DEBUG: Resetting npmrc (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.971Z] DEBUG: Resetting npmrc (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.971Z] DEBUG: checkOnboarding() (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.971Z] DEBUG: isOnboarded() (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.971Z] DEBUG: findPr(renovate/configure, Configure Renovate, !open) (repository=idelsink/bootstrap)
+[2026-12-03T02:05:54.971Z] DEBUG: PR cache: sync fetch (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.322Z] DEBUG: http cache: saving https://api.github.com/repos/idelsink/bootstrap/pulls?per_page=20&state=all&sort=updated&direction=desc&page=1 (etag="245d4234898a29a68792eef692c4deff328ce7d38b3396dc5b051ff448c13283", lastModified=undefined) (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.322Z] DEBUG: PR cache: Filtered 1 PRs to 1 (user=renovate-iws[bot]) (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.329Z] DEBUG: PR cache: getPrList success (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.329Z]        "pullsTotal": 1,
+[2026-12-03T02:05:55.329Z]        "requestsTotal": 1,
+[2026-12-03T02:05:55.329Z]        "apiQuotaAffected": true,
+[2026-12-03T02:05:55.329Z]        "durationMs": 359
+[2026-12-03T02:05:55.330Z] DEBUG: Found PR #1 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.330Z] DEBUG: Checking cached config file name (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.476Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/bootstrap/contents/renovate.json from 2026-12-01T20:56:45.491Z (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.478Z] DEBUG: Existing config file confirmed (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.478Z] DEBUG: Repository config (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.478Z]        "fileName": "renovate.json",
+[2026-12-03T02:05:55.478Z]        "config": {
+[2026-12-03T02:05:55.478Z]          "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-03T02:05:55.478Z]          "extends": ["github>idelsink/renovate-runner"]
+[2026-12-03T02:05:55.478Z]        }
+[2026-12-03T02:05:55.478Z] DEBUG: Repo is onboarded (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.635Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/bootstrap/contents/renovate.json from 2026-12-03T02:05:55.476Z (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.635Z] DEBUG: migrateAndValidate() (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.635Z] DEBUG: No config migration necessary (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.785Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/renovate-runner/contents/default.json from 2026-12-01T20:56:43.851Z (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.792Z] DEBUG: Resolved shallow config, without merging internal presets (repository=idelsink/bootstrap)
+[2026-12-03T02:05:55.792Z]        "renovateVersion": "45.4.0",
+[2026-12-03T02:05:55.792Z]        "config": {
+[2026-12-03T02:05:55.793Z]          "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-03T02:05:55.793Z]          "schedule": ["before 6am on Monday"],
+[2026-12-03T02:05:55.793Z]          "prConcurrentLimit": 5,
+[2026-12-03T02:05:55.793Z]          "postUpdateOptions": ["npmInstallTwice"],
+[2026-12-03T02:05:55.793Z]          "customManagers": [
+[2026-12-03T02:05:55.793Z]            {
+[2026-12-03T02:05:55.793Z]              "customType": "regex",
+[2026-12-03T02:05:55.793Z]              "description": [
+[2026-12-03T02:05:55.793Z]                "Container image references with digest pinning (registry/image:1.2.3@shaabc123...), annotated with # renovate: or // renovate:. Captures tag as currentValue and sha256 as currentDigest for atomic updates."
+[2026-12-03T02:05:55.793Z]              ],
+[2026-12-03T02:05:55.793Z]              "managerFilePatterns": ["/./"],
+[2026-12-03T02:05:55.793Z]              "matchStrings": [
+[2026-12-03T02:05:55.793Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)@(?<currentDigest>[^\\s\"']+)"
+[2026-12-03T02:05:55.793Z]              ],
+[2026-12-03T02:05:55.793Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-03T02:05:55.793Z]            },
+[2026-12-03T02:05:55.793Z]            {
+[2026-12-03T02:05:55.793Z]              "customType": "regex",
+[2026-12-03T02:05:55.793Z]              "description": [
+[2026-12-03T02:05:55.793Z]                "Container image references with tag only (no digest), annotated with # renovate: or // renovate:. Matches key-value lines where the value is a registry/path:tag."
+[2026-12-03T02:05:55.793Z]              ],
+[2026-12-03T02:05:55.793Z]              "managerFilePatterns": ["/./"],
+[2026-12-03T02:05:55.793Z]              "matchStrings": [
+[2026-12-03T02:05:55.793Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)(?:[\"'\\s]|$)"
+[2026-12-03T02:05:55.793Z]              ],
+[2026-12-03T02:05:55.793Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-03T02:05:55.793Z]            },
+[2026-12-03T02:05:55.793Z]            {
+[2026-12-03T02:05:55.793Z]              "customType": "regex",
+[2026-12-03T02:05:55.793Z]              "description": [
+[2026-12-03T02:05:55.793Z]                "Plain version strings annotated with # renovate: or // renovate:. Handles both assignment (KEY=) and key-value (key:) styles for any datasource."
+[2026-12-03T02:05:55.793Z]              ],
+[2026-12-03T02:05:55.793Z]              "managerFilePatterns": ["/./"],
+[2026-12-03T02:05:55.793Z]              "matchStrings": [
+[2026-12-03T02:05:55.793Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?(?<currentValue>[^\\s@\"'#:]+)(?:[\"'\\s]|$)"
+[2026-12-03T02:05:55.793Z]              ],
+[2026-12-03T02:05:55.793Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-03T02:05:55.793Z]            }
+[2026-12-03T02:05:55.793Z]          ],
+[2026-12-03T02:05:55.793Z]          "packageRules": [
+[2026-12-03T02:05:55.793Z]            {
+[2026-12-03T02:05:55.793Z]              "description": [
+[2026-12-03T02:05:55.793Z]                "Ensure github-actions inline comments always use full vX.Y.Z semver tags"
+[2026-12-03T02:05:55.793Z]              ],
+[2026-12-03T02:05:55.793Z]              "matchManagers": ["github-actions"],
+[2026-12-03T02:05:55.793Z]              "matchDepTypes": ["action"],
+[2026-12-03T02:05:55.793Z]              "extractVersion": "^(?<version>v?\\d+\\.\\d+\\.\\d+)$",
+[2026-12-03T02:05:55.793Z]              "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$"
+[2026-12-03T02:05:55.793Z]            },
+[2026-12-03T02:05:55.793Z]            {
+[2026-12-03T02:05:55.793Z]              "description": [
+[2026-12-03T02:05:55.793Z]                "Disable digest pinning for regex manager deps without a currentDigest capture group"
+[2026-12-03T02:05:55.793Z]              ],
+[2026-12-03T02:05:55.793Z]              "matchManagers": ["custom.regex"],
+[2026-12-03T02:05:55.793Z]              "matchUpdateTypes": ["pin", "pinDigest"],
+[2026-12-03T02:05:55.793Z]              "enabled": false
+[2026-12-03T02:05:55.793Z]            },
+[2026-12-03T02:05:55.793Z]            {
+[2026-12-03T02:05:55.793Z]              "description": ["Disable digest pinning for kustomize OCI helmCharts"],
+[2026-12-03T02:05:55.793Z]              "matchManagers": ["kustomize"],
+[2026-12-03T02:05:55.793Z]              "matchDepTypes": ["HelmChart"],
+[2026-12-03T02:05:55.793Z]              "matchUpdateTypes": ["pin", "pinDigest"],
+[2026-12-03T02:05:55.793Z]              "enabled": false
+[2026-12-03T02:05:55.793Z]            }
+[2026-12-03T02:05:55.793Z]          ]
+[2026-12-03T02:05:55.793Z]        },
+[2026-12-03T02:05:55.793Z]        "visitedPresets": {
+[2026-12-03T02:05:55.793Z]          "merged": ["github>idelsink/renovate-runner"],
+[2026-12-03T02:05:55.793Z]          "unmerged": ["config:best-practices"]
+[2026-12-03T02:05:55.793Z]        }
+[2026-12-03T02:05:56.575Z] DEBUG: Found repo ignorePaths (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.575Z]        "ignorePaths": [
+[2026-12-03T02:05:56.575Z]          "**/node_modules/**",
+[2026-12-03T02:05:56.575Z]          "**/bower_components/**",
+[2026-12-03T02:05:56.575Z]          "**/vendor/**",
+[2026-12-03T02:05:56.575Z]          "**/examples/**",
+[2026-12-03T02:05:56.575Z]          "**/__tests__/**",
+[2026-12-03T02:05:56.575Z]          "**/test/**",
+[2026-12-03T02:05:56.575Z]          "**/tests/**",
+[2026-12-03T02:05:56.575Z]          "**/__fixtures__/**",
+[2026-12-03T02:05:56.575Z]          "**/.mise/locks/**",
+[2026-12-03T02:05:56.575Z]          "**/.config/mise/locks/**"
+[2026-12-03T02:05:56.575Z]        ]
+[2026-12-03T02:05:56.751Z] DEBUG: GET https://api.github.com/repos/idelsink/bootstrap/dependabot/alerts?state=open&direction=asc&per_page=100 = (code=ERR_NON_2XX_3XX_RESPONSE, statusCode=403 retryCount=0, duration=154) (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.752Z] DEBUG: GitHub failure: Resource not accessible by integration (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.752Z]        "err": {
+[2026-12-03T02:05:56.752Z]          "name": "HTTPError",
+[2026-12-03T02:05:56.752Z]          "code": "ERR_NON_2XX_3XX_RESPONSE",
+[2026-12-03T02:05:56.752Z]          "timings": {
+[2026-12-03T02:05:56.752Z]            "start": 1796263556593,
+[2026-12-03T02:05:56.752Z]            "socket": 1796263556593,
+[2026-12-03T02:05:56.752Z]            "lookup": 1796263556593,
+[2026-12-03T02:05:56.752Z]            "connect": 1796263556593,
+[2026-12-03T02:05:56.752Z]            "secureConnect": 1796263556593,
+[2026-12-03T02:05:56.752Z]            "upload": 1796263556593,
+[2026-12-03T02:05:56.752Z]            "response": 1796263556746,
+[2026-12-03T02:05:56.752Z]            "end": 1796263556747,
+[2026-12-03T02:05:56.752Z]            "phases": {
+[2026-12-03T02:05:56.752Z]              "wait": 0,
+[2026-12-03T02:05:56.752Z]              "dns": 1,
+[2026-12-03T02:05:56.752Z]              "tcp": 51,
+[2026-12-03T02:05:56.752Z]              "tls": 37,
+[2026-12-03T02:05:56.752Z]              "request": 0,
+[2026-12-03T02:05:56.752Z]              "firstByte": 153,
+[2026-12-03T02:05:56.752Z]              "download": 1,
+[2026-12-03T02:05:56.752Z]              "total": 154
+[2026-12-03T02:05:56.752Z]            }
+[2026-12-03T02:05:56.752Z]          },
+[2026-12-03T02:05:56.752Z]          "options": {
+[2026-12-03T02:05:56.752Z]            "headers": {
+[2026-12-03T02:05:56.752Z]              "user-agent": "Renovate/45.4.0 (https://github.com/renovatebot/renovate)",
+[2026-12-03T02:05:56.752Z]              "accept": "application/vnd.github+json, application/vnd.github.v3+json",
+[2026-12-03T02:05:56.752Z]              "authorization": "***********",
+[2026-12-03T02:05:56.752Z]              "accept-encoding": "gzip, deflate, br, zstd"
+[2026-12-03T02:05:56.752Z]            },
+[2026-12-03T02:05:56.752Z]            "url": "https://api.github.com/repos/idelsink/bootstrap/dependabot/alerts?state=open&direction=asc&per_page=100",
+[2026-12-03T02:05:56.752Z]            "hostType": "github",
+[2026-12-03T02:05:56.752Z]            "username": "",
+[2026-12-03T02:05:56.753Z]            "password": "",
+[2026-12-03T02:05:56.753Z]            "method": "GET",
+[2026-12-03T02:05:56.753Z]            "http2": false
+[2026-12-03T02:05:56.753Z]          },
+[2026-12-03T02:05:56.753Z]          "message": "Request failed with status code 403 (Forbidden): GET https://api.github.com/repos/idelsink/bootstrap/dependabot/alerts?state=open&direction=asc&per_page=100",
+[2026-12-03T02:05:56.753Z]          "response": {
+[2026-12-03T02:05:56.753Z]            "statusCode": 403,
+[2026-12-03T02:05:56.753Z]            "statusMessage": "Forbidden",
+[2026-12-03T02:05:56.753Z]            "body": {
+[2026-12-03T02:05:56.753Z]              "message": "Resource not accessible by integration",
+[2026-12-03T02:05:56.753Z]              "documentation_url": "https://docs.github.com/rest/dependabot/alerts#list-dependabot-alerts-for-a-repository",
+[2026-12-03T02:05:56.753Z]              "status": "403"
+[2026-12-03T02:05:56.753Z]            },
+[2026-12-03T02:05:56.753Z]            "headers": {
+[2026-12-03T02:05:56.753Z]              "date": "Thu, 03 Dec 2026 02:05:56 GMT",
+[2026-12-03T02:05:56.753Z]              "content-type": "application/json; charset=utf-8",
+[2026-12-03T02:05:56.753Z]              "x-github-media-type": "github.v3; format=json",
+[2026-12-03T02:05:56.753Z]              "x-accepted-github-permissions": "vulnerability_alerts=read",
+[2026-12-03T02:05:56.753Z]              "x-github-api-version-selected": "2022-11-28",
+[2026-12-03T02:05:56.753Z]              "access-control-expose-headers": "ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning",
+[2026-12-03T02:05:56.753Z]              "access-control-allow-origin": "*",
+[2026-12-03T02:05:56.753Z]              "strict-transport-security": "max-age=31536000; includeSubdomains; preload",
+[2026-12-03T02:05:56.753Z]              "x-frame-options": "deny",
+[2026-12-03T02:05:56.753Z]              "x-content-type-options": "nosniff",
+[2026-12-03T02:05:56.753Z]              "x-xss-protection": "0",
+[2026-12-03T02:05:56.753Z]              "referrer-policy": "origin-when-cross-origin, strict-origin-when-cross-origin",
+[2026-12-03T02:05:56.753Z]              "content-security-policy": "default-src 'none'",
+[2026-12-03T02:05:56.753Z]              "vary": "Accept-Encoding, Accept, X-Requested-With",
+[2026-12-03T02:05:56.753Z]              "transfer-encoding": "chunked",
+[2026-12-03T02:05:56.753Z]              "x-github-request-id": "3058:193DF5:A5015:209DEE:6B10CE83",
+[2026-12-03T02:05:56.753Z]              "x-github-edge-region": "iad",
+[2026-12-03T02:05:56.753Z]              "server": "github.com",
+[2026-12-03T02:05:56.753Z]              "x-ratelimit-limit": "7050",
+[2026-12-03T02:05:56.753Z]              "x-ratelimit-remaining": "6947",
+[2026-12-03T02:05:56.753Z]              "x-ratelimit-reset": "1796267118",
+[2026-12-03T02:05:56.753Z]              "x-ratelimit-used": "103",
+[2026-12-03T02:05:56.753Z]              "x-ratelimit-resource": "core"
+[2026-12-03T02:05:56.753Z]            },
+[2026-12-03T02:05:56.753Z]            "httpVersion": "1.1",
+[2026-12-03T02:05:56.753Z]            "retryCount": 0
+[2026-12-03T02:05:56.753Z]          }
+[2026-12-03T02:05:56.753Z]        }
+[2026-12-03T02:05:56.753Z]        HTTPError: Request failed with status code 403 (Forbidden): GET https://**redacted**@16.2.0/node_modules/got/dist/source/as-promise/index.js:143:46
+[2026-12-03T02:05:56.753Z]            at Request.<anonymous> (file:///usr/local/renovate/node_modules/.pnpm/got@16.2.0/node_modules/got/dist/source/as-promise/index.js:147:19)
+[2026-12-03T02:05:56.753Z]            at Request.wrapper (node:events:639:12)
+[2026-12-03T02:05:56.753Z]            at Request.emit (node:events:514:20)
+[2026-12-03T02:05:56.753Z]            at Request.emit (node:domain:473:12)
+[2026-12-03T02:05:56.753Z]            at Request._onResponseBase (file:///usr/local/renovate/node_modules/.pnpm/got@16.2.0/node_modules/got/dist/source/core/index.js:1272:22)
+[2026-12-03T02:05:56.753Z]            at processTicksAndRejections (node:internal/process/task_queues:104:5)
+[2026-12-03T02:05:56.753Z]            at Request._onResponse (file:///usr/local/renovate/node_modules/.pnpm/got@16.2.0/node_modules/got/dist/source/core/index.js:1348:13)
+[2026-12-03T02:05:56.764Z] DEBUG: Error retrieving vulnerability alerts (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.764Z]        "err": {"message": "integration-unauthorized"}
+[2026-12-03T02:05:56.764Z]        Error: integration-unauthorized
+[2026-12-03T02:05:56.764Z]            at handleGotError (file:///usr/local/renovate/lib/util/http/github.ts:207:12)
+[2026-12-03T02:05:56.764Z]            at GithubHttp.handleError (file:///usr/local/renovate/lib/util/http/github.ts:456:11)
+[2026-12-03T02:05:56.764Z]            at GithubHttp.request (file:///usr/local/renovate/lib/util/http/http.ts:370:12)
+[2026-12-03T02:05:56.764Z]            at processTicksAndRejections (node:internal/process/task_queues:104:5)
+[2026-12-03T02:05:56.764Z]            at GithubHttp.requestJsonUnsafe (file:///usr/local/renovate/lib/util/http/github.ts:470:20)
+[2026-12-03T02:05:56.764Z]            at GithubHttp.requestJson (file:///usr/local/renovate/lib/util/http/http.ts:489:17)
+[2026-12-03T02:05:56.764Z]            at Proxy.getVulnerabilityAlerts (file:///usr/local/renovate/lib/modules/platform/github/index.ts:2528:7)
+[2026-12-03T02:05:56.765Z]            at detectVulnerabilityAlerts (file:///usr/local/renovate/lib/workers/repository/init/vulnerability.ts:60:18)
+[2026-12-03T02:05:56.765Z]            at initRepo (file:///usr/local/renovate/lib/workers/repository/init/index.ts:72:12)
+[2026-12-03T02:05:56.765Z]            at instrument.attributes (file:///usr/local/renovate/lib/workers/repository/index.ts:87:18)
+[2026-12-03T02:05:56.765Z]            at renovateRepository (file:///usr/local/renovate/lib/workers/repository/index.ts:62:39)
+[2026-12-03T02:05:56.765Z]            at instrument.attributes (file:///usr/local/renovate/lib/workers/global/index.ts:241:13)
+[2026-12-03T02:05:56.765Z]            at start (file:///usr/local/renovate/lib/workers/global/index.ts:222:7)
+[2026-12-03T02:05:56.765Z]            at file:///usr/local/renovate/lib/renovate.ts:29:22
+[2026-12-03T02:05:56.765Z]  WARN: Cannot access vulnerability alerts. Please ensure permissions have been granted. (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.765Z]        "url": "https://docs.renovatebot.com/configuration-options/#vulnerabilityalerts"
+[2026-12-03T02:05:56.765Z] DEBUG: No vulnerability alerts found (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.765Z] DEBUG: No vulnerability alerts found (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.766Z] DEBUG: findIssue(Dependency Dashboard) (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.767Z] DEBUG: Issues cache: Done reconciling by iterating over all items (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.767Z] DEBUG: Issues cache: synced (repository=idelsink/bootstrap)
+[2026-12-03T02:05:56.767Z] DEBUG: Found issue 2 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.001Z] DEBUG: http cache: saving https://api.github.com/repos/idelsink/bootstrap/issues/2 (etag=W/"f8e9d61d77eaf4c297c054ecc46d600ee9ee4ca2b21eb266ce27e700498301f0", lastModified=Thu, 03 Dec 2026 02:05:30 GMT) (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.001Z] DEBUG: Issues cache: Updating issue 2 in cache (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.002Z] DEBUG: No baseBranches (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.002Z] DEBUG: extract() (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.088Z] DEBUG: Cached extract for sha=f4253d7430a4aade09ea53bde20671892193b0f6 is valid and can be used (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.089Z]  INFO: Dependency extraction complete (repository=idelsink/bootstrap, baseBranch=main)
+[2026-12-03T02:05:57.089Z]        "stats": {
+[2026-12-03T02:05:57.089Z]          "managers": {"renovate-config": {"fileCount": 1, "depCount": 1}},
+[2026-12-03T02:05:57.089Z]          "total": {"fileCount": 1, "depCount": 1}
+[2026-12-03T02:05:57.089Z]        }
+[2026-12-03T02:05:57.091Z] DEBUG: PackageFiles.add() - Package file saved for base branch (repository=idelsink/bootstrap, baseBranch=main)
+[2026-12-03T02:05:57.091Z] DEBUG: Package releases lookups complete (repository=idelsink/bootstrap, baseBranch=main)
+[2026-12-03T02:05:57.092Z] DEBUG: Repository libYears (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.092Z]        "libYears": {"managers": {"renovate-config": 0}, "total": 0},
+[2026-12-03T02:05:57.092Z]        "dependencyStatus": {"outdated": 0, "total": 1}
+[2026-12-03T02:05:57.092Z] DEBUG: branchifyUpgrades (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.093Z] DEBUG: detectSemanticCommits() (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.093Z] DEBUG: semanticCommits: returning "disabled" from cache (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.094Z] DEBUG: 0 flattened updates found:  (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.094Z] DEBUG: Returning 0 branch(es) (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.094Z] DEBUG: config.repoIsOnboarded=true (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.095Z] DEBUG: packageFiles with updates (repository=idelsink/bootstrap, baseBranch=main)
+[2026-12-03T02:05:57.095Z]        "config": {
+[2026-12-03T02:05:57.095Z]          "renovate-config": [
+[2026-12-03T02:05:57.095Z]            {
+[2026-12-03T02:05:57.095Z]              "deps": [
+[2026-12-03T02:05:57.095Z]                {
+[2026-12-03T02:05:57.095Z]                  "depName": "idelsink/renovate-runner",
+[2026-12-03T02:05:57.095Z]                  "packageName": "idelsink/renovate-runner",
+[2026-12-03T02:05:57.095Z]                  "skipReason": "unspecified-version",
+[2026-12-03T02:05:57.095Z]                  "updates": []
+[2026-12-03T02:05:57.095Z]                }
+[2026-12-03T02:05:57.095Z]              ],
+[2026-12-03T02:05:57.095Z]              "packageFile": "renovate.json"
+[2026-12-03T02:05:57.095Z]            }
+[2026-12-03T02:05:57.095Z]          ]
+[2026-12-03T02:05:57.095Z]        }
+[2026-12-03T02:05:57.095Z] DEBUG: detectSemanticCommits() (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.095Z] DEBUG: semanticCommits: returning "disabled" from cache (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.095Z] DEBUG: processRepo() (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.095Z] DEBUG: Processing 0 branches:  (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.096Z] DEBUG: 0 PRs are currently open (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.096Z] DEBUG: ConcurrentPRs count = 0 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.096Z] DEBUG: 0 PRs are currently open (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.096Z] DEBUG: VulnerabilityConcurrentPRs count = 0 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.097Z] DEBUG: 0 already existing branches found. (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.097Z] DEBUG: Branches count = 0 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.097Z] DEBUG: 0 already existing branches found. (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.097Z] DEBUG: VulnerabilityBranches count = 0 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.098Z] DEBUG: Calculating PRs created so far in this hour currentHourStart=2026-12-03T02:00:00.000Z (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.098Z] DEBUG: 0 PRs have been created so far in this hour. (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.098Z] DEBUG: HourlyPRs count = 0 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.098Z] DEBUG: Calculating commits so far in this hour currentHourStart=2026-12-03T02:00:00.000Z, for 0 branches (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.098Z] DEBUG: 0 commits so far in this hour. (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.099Z] DEBUG: HourlyCommits count = 0 (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.256Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/bootstrap/contents/renovate.json from 2026-12-03T02:05:55.634Z (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.256Z] DEBUG: Config does not need migration (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.257Z] DEBUG: ensureDependencyDashboard() (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.257Z] DEBUG: Ensuring Dependency Dashboard (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.257Z] DEBUG: Checking packageFiles for deprecated or replacement packages (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.563Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/bootstrap/issues/2 from 2026-12-03T02:05:57.000Z (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.563Z] DEBUG: Issues cache: Updating issue 2 in cache (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.891Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/bootstrap/issues/2 from 2026-12-03T02:05:57.562Z (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.892Z] DEBUG: Issues cache: Updating issue 2 in cache (repository=idelsink/bootstrap)
+[2026-12-03T02:05:57.906Z] DEBUG: ensureIssue(Dependency Dashboard) (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.166Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/bootstrap/issues/2 from 2026-12-03T02:05:57.891Z (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.166Z] DEBUG: Issues cache: Updating issue 2 in cache (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.166Z] DEBUG: Issue is open and up to date - nothing to do (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.166Z] DEBUG: checkReconfigureBranch() (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.167Z] DEBUG: No reconfigure branch found (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.167Z]        "reconfigureBranch": "renovate/reconfigure"
+[2026-12-03T02:05:58.167Z] DEBUG: Removing any stale branches (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.167Z] DEBUG: config.repoIsOnboarded=true (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.167Z] DEBUG: No renovate branches found (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.178Z] DEBUG: PackageFiles.clear() - Package files deleted (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.179Z] DEBUG: Branch summary (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.179Z]        "cacheModified": true,
+[2026-12-03T02:05:58.179Z]        "baseBranches": [{"branchName": "main", "sha": "f4253d7430a4aade09ea53bde20671892193b0f6"}],
+[2026-12-03T02:05:58.179Z]        "branches": [],
+[2026-12-03T02:05:58.179Z]        "defaultBranch": "main",
+[2026-12-03T02:05:58.179Z]        "inactiveBranches": []
+[2026-12-03T02:05:58.179Z] DEBUG: Renovate repository PR statistics (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.179Z]        "stats": {"total": 0, "open": 0, "closed": 0, "merged": 0},
+[2026-12-03T02:05:58.179Z]        "lastPRMergedAt": undefined
+[2026-12-03T02:05:58.179Z] DEBUG: Repository result: done, status: onboarded, enabled: true, onboarded: true (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.180Z] DEBUG: repository problems (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.180Z]        "repoProblems": [
+[2026-12-03T02:05:58.180Z]          "⚠️ WARN: Cannot access vulnerability alerts. Please ensure permissions have been granted."
+[2026-12-03T02:05:58.180Z]        ]
+[2026-12-03T02:05:58.180Z] DEBUG: Repository timing splits (milliseconds) (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.180Z]        "splits": {"init": 2513, "onboarding": 1, "extract": 324, "lookup": 5, "update": 3},
+[2026-12-03T02:05:58.180Z]        "total": 3928
+[2026-12-03T02:05:58.181Z] DEBUG: Package cache statistics (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.181Z]        "get": {"count": 0, "avgMs": 0, "medianMs": 0, "maxMs": 0, "totalMs": 0},
+[2026-12-03T02:05:58.181Z]        "set": {"count": 0, "avgMs": 0, "medianMs": 0, "maxMs": 0, "totalMs": 0}
+[2026-12-03T02:05:58.181Z] DEBUG: HTTP statistics (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.181Z]        "hosts": {
+[2026-12-03T02:05:58.181Z]          "api.github.com": {
+[2026-12-03T02:05:58.181Z]            "count": 11,
+[2026-12-03T02:05:58.181Z]            "reqAvgMs": 237,
+[2026-12-03T02:05:58.181Z]            "reqMedianMs": 230,
+[2026-12-03T02:05:58.181Z]            "reqMaxMs": 401,
+[2026-12-03T02:05:58.181Z]            "queueAvgMs": 0,
+[2026-12-03T02:05:58.181Z]            "queueMedianMs": 0,
+[2026-12-03T02:05:58.182Z]            "queueMaxMs": 1
+[2026-12-03T02:05:58.182Z]          }
+[2026-12-03T02:05:58.182Z]        },
+[2026-12-03T02:05:58.182Z]        "requests": 11
+[2026-12-03T02:05:58.182Z] DEBUG: HTTP cache statistics (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.182Z]        "https://api.github.com": {
+[2026-12-03T02:05:58.182Z]          "/repos/idelsink/bootstrap/contents/renovate.json": {"hit": 3, "miss": 0},
+[2026-12-03T02:05:58.182Z]          "/repos/idelsink/bootstrap/issues/2": {"hit": 3, "miss": 1},
+[2026-12-03T02:05:58.182Z]          "/repos/idelsink/bootstrap/pulls": {"hit": 0, "miss": 1},
+[2026-12-03T02:05:58.182Z]          "/repos/idelsink/renovate-runner/contents/default.json": {"hit": 1, "miss": 0}
+[2026-12-03T02:05:58.182Z]        }
+[2026-12-03T02:05:58.182Z] DEBUG: Lookup statistics (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.182Z] DEBUG: getReleases statistics summary (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.182Z]        "stats": {"count": 0, "avgMs": 0, "medianMs": 0, "maxMs": 0, "totalMs": 0},
+[2026-12-03T02:05:58.182Z]        "datasources": {}
+[2026-12-03T02:05:58.183Z] DEBUG: Cache fallback URLs (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.183Z]        "count": 0,
+[2026-12-03T02:05:58.183Z]        "hits": {}
+[2026-12-03T02:05:58.183Z] DEBUG: Git operations statistics (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.183Z]        "other": {
+[2026-12-03T02:05:58.183Z]          "count": 1,
+[2026-12-03T02:05:58.183Z]          "avgMs": 299,
+[2026-12-03T02:05:58.183Z]          "medianMs": 298.825984,
+[2026-12-03T02:05:58.183Z]          "maxMs": 298.825984,
+[2026-12-03T02:05:58.183Z]          "totalMs": 299
+[2026-12-03T02:05:58.183Z]        }
+[2026-12-03T02:05:58.183Z]  INFO: Repository finished (repository=idelsink/bootstrap)
+[2026-12-03T02:05:58.183Z]        "cloned": false,
+[2026-12-03T02:05:58.183Z]        "durationMs": 3928,
+[2026-12-03T02:05:58.183Z]        "result": "done",
+[2026-12-03T02:05:58.183Z]        "status": "onboarded",
+[2026-12-03T02:05:58.183Z]        "enabled": true,
+[2026-12-03T02:05:58.184Z]        "onboarded": true,
+[2026-12-03T02:05:58.184Z]        "exitCode": 0
+[2026-12-03T02:05:58.184Z] DEBUG: Checking file package cache for expired items
+[2026-12-03T02:05:58.192Z] DEBUG: Cache GC: kept 0 content entries (0 bytes), removed 0 orphaned (0 bytes) in 5ms
+[2026-12-03T02:05:58.192Z] DEBUG: Deleted 0 of 0 file cached entries in 7ms
